@@ -1,0 +1,169 @@
+body {
+  font-family: "Marcellus", serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.menu-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.menu-section h1 {
+  color: #ff9900;
+  margin-bottom: 10px;
+}
+
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 220px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s ease;
+
+ 
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+  
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.product-card h2 {
+  font-size: 1.2em;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.product-card p {
+  font-size: 0.95em;
+  margin: 5px 0;
+  color: #666;
+}
+
+.cart-btn {
+  background-color: #ff9900;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart-btn:hover {
+  background-color: #cc7a00;
+}
+
+body {
+  font-family: "Marcellus", serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fff;
+}
+
+.menu-section {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.menu-section h1 {
+  color: #ff9900;
+  margin-bottom: 30px;
+}
+
+.product-row {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-bottom: 40px;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  width: 220px;
+  padding: 20px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s ease;
+}
+
+.product-card:hover {
+  transform: scale(1.03);
+}
+
+.product-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+
+.product-card h2 {
+  font-size: 1.2em;
+  margin: 10px 0 5px;
+  color: #333;
+}
+
+.product-card p {
+  font-size: 0.95em;
+  margin: 5px 0;
+  color: #666;
+}
+
+.cart-btn {
+  background-color: #ff9900;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  margin-top: 10px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.cart-btn:hover {
+  background-color: #cc7a00;
+}
+
+
+
+
+
+/* Footer */
+.footer {
+  background-color: #000;
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.footer-logo {
+  font-size: 2em;
+  margin-bottom: 10px;
+  color: #ff9900;
+}
+
+.footer-content p {
+  margin: 6px 0;
+  font-size: 1em;
+}
